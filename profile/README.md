@@ -1,10 +1,20 @@
-# Welcome to GPA Management
-![Uptime Robot ratio (30 days)](https://img.shields.io/uptimerobot/ratio/m796975078-30fba9120b176e9641be9050?style=for-the-badge&logo=uptime&logoColor=%33333&label=uptime)
+# GPA-Management
 
+GPA-Management is an Austrian technology initiative founded in summer 2023 by two young founders. We explore practical digital products and services with an emphasis on useful technology, reliable operation, and sustainable improvement.
 
+## Focus
 
+- building and improving digital projects
+- applying modern technology to practical problems
+- maintaining reliable services and transparent operational status
+- learning quickly and turning ideas into working systems
 
+## Service status
 
+[![Uptime](https://status.gpa-management.at/api/badge/1/uptime)](https://status.gpa-management.at/)
 
-In the summer of 2023, GPA Management was established by two young Austrian men who were visionaries and passionate about innovation, success, and making a mark in this world. Our team consists of individuals who are creative thinkers as well as technology lovers. We have an excellent mix of skill and determination like none other.
+The badge links to the public GPA-Management status page. Availability shown there reflects the monitored services and the monitoring configuration in use.
 
+## About this profile
+
+This page is maintained through the organization’s public `.github` repository. Project-specific installation, usage, and support information belongs in the README of each corresponding repository.
